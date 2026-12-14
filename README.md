@@ -6,6 +6,8 @@ Partie de [Public Policy Lab](https://github.com/public-policy-labs) : moteur et
 
 État (16/12/2026) : adaptateur migré (paquet `public_policy_lab_mali`, voir ci-dessous).
 
+Instance : déployée le 16/12/2026 sur le serveur (10.131.1.2:8811) par [public-policy-labs/deploy](https://github.com/public-policy-labs/deploy) (`pays/mali`) ; adresse publique https://lab-mali.tax-benefit.org en attente du DNS et du client Keycloak `lab-mali`.
+
 ## Adaptateur pays
 
 Le paquet `public_policy_lab_mali` déclare le pays `mali` auprès d'[openfisca-policy-app](https://github.com/public-policy-labs/openfisca-policy-app)
