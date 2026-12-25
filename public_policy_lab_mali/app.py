@@ -29,6 +29,8 @@ class Mali(TaxeIneqCountry):
     )
     # Valeurs retenues le 13/12/2026, conventionnelles : en 2011, TVA à 18 % sans taux réduit
     # obligatoire (OMC WT/TPR/S/236, § 70) ; TEC UEMOA à 4 bandes, sans bande à 35 % (§ 61).
+    # Même repli que celui du scénario d'étude du cœur (replis.BIENS_SPECIFIQUES_AVANT_2015, décision du 25/12/2026,
+    # afrique-ouest #46) ; l'application n'applique que celui-ci, avec la source propre au pays.
     conventional_fallbacks = (
         ConventionalFallback(
             f"{TAX_PARAMETERS}.tva.taux_reduit", f"{TAX_PARAMETERS}.tva.taux_normal",
