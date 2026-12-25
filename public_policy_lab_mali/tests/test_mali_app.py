@@ -59,7 +59,7 @@ def test_reforme_tva(legislation):
 
 
 def test_cle_de_cache(monkeypatch):
-    monkeypatch.setattr(MALI, "_fingerprint", "empreinte-factice")
+    monkeypatch.setattr(MALI, "_fingerprints", {MALI.survey_year: "empreinte-factice"})
     options = MALI.default_options()
     assert options == Options(year=2011)
     reference = cache_key(MALI.cache_content(options, {}))
