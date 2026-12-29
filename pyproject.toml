@@ -28,6 +28,10 @@ mali = "public_policy_lab_mali.app:COUNTRY"
 [tool.setuptools.packages.find]
 include = ["public_policy_lab_mali*"]
 
+# reviewed.yml : case « relu » de la politique IA (Q308 b, openfisca-policy-app >= 0.23), lue dans le paquet installé.
+[tool.setuptools.package-data]
+public_policy_lab_mali = ["reviewed.yml"]
+
 [tool.ruff]
 line-length = 120
 
